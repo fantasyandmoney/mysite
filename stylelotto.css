@@ -1,0 +1,105 @@
+body{
+    background-image: url("niekazino.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+button{
+    border-radius: 15px;
+}
+input{
+    border-radius: 10px;
+}
+select{
+    border-radius: 10px;
+}
+table{
+    border: 3px solid  black;
+    color:black;
+    border-collapse: collapse;
+    background-color: red;
+}
+th{
+    border: 2px solid  black;
+}
+td{
+    border: 1px solid  black;
+}
+#wyborlottoBox{
+    background-color: red;
+    background-size: 20%;
+    border-radius: 35px;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    width: 250px;
+}
+#wyborlottoBox button{
+    background-color: rgba(128, 0, 0, 0.5);
+}
+#wyborlottoBox select{
+    background-color: rgba(128, 0, 0, 0.5);
+}
+#graBox{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+}
+#graBox button{
+    background-color: rgb(0,128, 0);
+}
+#graBox input{
+    background-color: rgb(0,128, 0);
+}select
+#graBox input::placeholder{
+    color: white;
+}
+.graBoxStyl{
+    display: flex;
+    justify-content: center;
+    background-color: green;
+    background-size: 20%;
+    border-radius: 35px;
+    padding: 10px;
+    margin: 0px;
+    width: 250px;
+}
+#panelAdminaBoxStyle{
+    background-color: aliceblue;
+    background-image: url(ryzyki.jpg);
+    background-size: cover;
+    border: 10px solid red;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    color: white;
+}
+    #panelAdminaBox h2{
+        background-color: rgba(128, 0, 0, 0.5);
+        border-radius: 15px;
+        padding: 10px;
+    }
+    #panelAdminaBox p{
+        display: flex;
+        background-color: rgba(128, 0, 0, 0.5);
+        border-radius: 15px;
+        padding: 10px;
+        justify-content: space-between;
+    }
+#glownyzglowneiszych{
+    background-color: rgba(0, 128, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-self: center;
+    padding: 20px;
+    border: 10px solid  red;
+    border-radius: 35px;
+    margin: 20px;
+}
