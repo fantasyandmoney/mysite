@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,38 +7,43 @@
     <link rel="stylesheet" href="stylelotto.css">
 </head>
 <body>
-    <div id="glownyzglowneiszych">
-    <div id="wyborlottoBox">
-    <select id="wyborlottoPole" placeholder="Wybierz gre..." required>
-        <option value="" placeholder>Wybierz gre...</option>
-        <option value="6_42">Duże lotto</option>
-        <option value="5_42">Małe lotto</option>
-    </select>
-    <button onclick="Obstaw()">Obstaw</button>
+    <div id="mainContainer">
+        <div id="lottoSelectionBox">
+            <select id="lottoSelectionField" required>
+                <option value="">Choose a game...</option>
+                <option value="6_42">Large Lotto</option>
+                <option value="5_42">Small Lotto</option>
+            </select>
+            <button onclick="Obstaw()">Place a bet</button>
+        </div>
+
+        <div id="gameBox">
+        </div>
+
+        <div id="numbersTableBox">
+            <!-- <table id="mainNumbersTable">
+                <tbody id="numbersTable">
+                    <tr>
+                        <th>Game Mode</th>
+                        <th>Entered Numbers</th>
+                        <th>Drawn Numbers</th>
+                        <th>Prize</th>
+                    </tr>
+                </tbody>
+            </table> -->
+        </div>
     </div>
-    <div id="graBox">
+
+    <button onclick="Sekret()">Admin Panel</button> <!-- password - HASLO -->
+
+    <div id="adminPanelBox">
+        <!-- <h2>Administrator Panel</h2>
+        <p>Game Name <input type="text" id="adminPanelName"></p>
+        <p>Numbers to Draw <input type="number" id="adminPanelNumberCount"></p>
+        <p>Maximum Number <input type="number" id="adminPanelMaxNumber"></p>
+        <button onclick="DodajGre()">Add Game</button> -->
     </div>
-    <div id="tabelaLiczbBox">
-        <!-- <table id="tabelaliczbMAIN">
-            <tbody id="tabelaLiczb">
-                <tr>
-                    <th>Tryb gry</th>
-                    <th>Liczby wprowadzane</th>
-                    <th>Liczby wylosowane</th>
-                    <th>Nagroda</th>
-                </tr>
-            </tbody>
-        </table> -->
-    </div>
-    </div>
-    <button onclick="Sekret()">Panel admina</button> <!--haslo - HASLO -->
-    <div id="panelAdminaBox"> 
-        <!-- <h2>Panel administratora</h2>
-        <p>Nazwa gry <input type="text" id="panelAdminaNazwa"></p>
-        <p>Ile wylosować <input type="number" id="panelAdminaIloscLiczb"></p>
-        <p>Maksymalna liczba <input type="number" id="panelAdminaMaxLiczba"></p>
-        <button onclick="DodajGre()">Dodaj Gre</button> -->
-    </div>
+
     <script src="scriptlotto.js"></script>
 </body>
 </html>
