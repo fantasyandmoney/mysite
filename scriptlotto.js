@@ -10,7 +10,7 @@ function DodajGre(){
     let nazwaGry = document.getElementById("panelAdminaNazwa").value;
     let iloscLiczb = document.getElementById("panelAdminaIloscLiczb").value;
     let maxLiczba = document.getElementById("panelAdminaMaxLiczba").value;
-    let lista = document.getElementById("wyborlottoPole");
+    let lista = document.getElementById("lottoSelectionField");
 
     if(nazwaGry == 0 || iloscLiczb == 0 || maxLiczba == 0){
         alert("You have not filled in all the game fields!");
@@ -23,20 +23,22 @@ function DodajGre(){
 }
 
 function Obstaw(){
-    let ojciec = document.getElementById("graBox");
-    let wartoscgrybox = document.getElementById("graBox").value;
+    let ojciec = document.getElementById("gameBox");
+    ojciec.innerHTML = "";
 
-    if(wartoscgrybox != ""){
-        ojciec.innerHTML = "";
+    let gra = document.getElementById("lottoSelectionField").value;
+
+    if(gra == ""){
+        alert("You have not selected a game!");
+        return;
     }
 
-    let gra = document.getElementById("wyborlottoPole").value;
     liczbaCyfr = Number(gra.substring(0, gra.indexOf("_")));
     LiczbaMax = Number(gra.substring(gra.indexOf("_")+1));
 
     console.log(LiczbaMax);
 
-    let NazwaGryUI = document.getElementById("wyborlottoPole");
+    let NazwaGryUI = document.getElementById("lottoSelectionField");
     trybgry = NazwaGryUI.options[NazwaGryUI.selectedIndex].text;
 
     for(let i = 1; i <= liczbaCyfr; i++){
@@ -44,12 +46,7 @@ function Obstaw(){
         '<div class="graBoxStyl"><input type="number" id="liczba'+ i + '" placeholder="Number ' + i + '"></div><br>';
     }
 
-    if(liczbaCyfr != 0){
-        ojciec.innerHTML += '<button onclick="Graj()">Play!</button><br>';
-    }
-    else{
-        alert("You have not selected a game!");
-    };
+    ojciec.innerHTML += '<button onclick="Graj()">Play!</button><br>';
 }
 
 let X = [];
@@ -66,16 +63,16 @@ function Graj(){
     for(let i = 1; i <= liczbaCyfr; i++){
         let cyfra = document.getElementById('liczba' + i).value;
 
-        if(cyfra == 0){
+        if(cyfra == ""){
             alert("Number " + i + " is empty!");
-            X = [];
+            return;
         }
         else{
-            X.push(cyfra);
+            X.push(Number(cyfra));
         }
     }
 
-    for(let Q = -1; Q < liczbaCyfr; Q++){
+    for(let Q = 0; Q < liczbaCyfr; Q++){
         for(let O = Q + 1; O < liczbaCyfr; O++){
             if(X[Q] == X[O]){
                 dozwolone = false;
@@ -85,6 +82,7 @@ function Graj(){
 
     if(dozwolone == false){
         alert("Error! You may have entered identical numbers.");
+        return;
     }
 
     for(let i = 0; i < liczbaCyfr; i++){
@@ -104,9 +102,7 @@ function Graj(){
         for(let i = 1; i <= liczbaCyfr; i++){
             let liczbaWprowadzana = document.getElementById('liczba'+i).value;
             cyfrywprowadzane.push(liczbaWprowadzana);
-            console.log(liczbaWprowadzana);
-            console.log("Counter: " + counter);
-        };
+        }
 
         if(counter == liczbaCyfr){
             alert("YOU WON A MILLION!");
@@ -137,7 +133,7 @@ function cyfryFunction(){
     let cyfry3 = [];
 
     for(let i = 0; i < liczbaCyfr;){
-        let liczbaK = (Math.floor(Math.random() * LiczbaMax)+1);
+        let liczbaK = Math.floor(Math.random() * LiczbaMax) + 1;
 
         if(!cyfry3.includes(liczbaK)){
             cyfry3.push(liczbaK);
@@ -152,7 +148,7 @@ let counterTabeli = 0;
 
 function tabelaLiczb(){
     if(document.getElementById("tabelaliczbMAIN") === null){
-        let ojciecTrzy = document.getElementById("tabelaLiczbBox");
+        let ojciecTrzy = document.getElementById("numbersTableBox");
 
         ojciecTrzy.innerHTML = '<div id="tabelaLiczbBoxStyle"><table id="tabelaliczbMAIN">' +
             '<tbody id="tabelaLiczb">' +
@@ -166,9 +162,11 @@ function tabelaLiczb(){
         '</table></div>';
     }
 
-    if(counterTabeli > 10){
-        let ojciecDrugi = document.getElementById("wynikpodsumowanieitdID" + (counterTabeli-10));
-        ojciecDrugi.innerHTML = "";
+    if(counterTabeli >= 10){
+        let ojciecDrugi = document.getElementById("wynikpodsumowanieitdID" + (counterTabeli-9));
+        if(ojciecDrugi){
+            ojciecDrugi.remove();
+        }
     }
 
     counterTabeli++;
@@ -194,7 +192,7 @@ function Sekret(){
     let haslo = prompt("Enter password");
 
     if(haslo == "HASLO"){
-        let ojciec4chyba = document.getElementById("panelAdminaBox");
+        let ojciec4chyba = document.getElementById("adminPanelBox");
 
         ojciec4chyba.innerHTML = '<div id="panelAdminaBoxStyle"><h2>Administrator Panel</h2> <p>Game Name <input type="text" id="panelAdminaNazwa"></p><p>Numbers to Draw <input type="number" id="panelAdminaIloscLiczb"></p><p>Maximum Number <input type="number" id="panelAdminaMaxLiczba"></p><button onclick="DodajGre()">Add Game</button><button onclick="Zamykanie()">Close Panel</button></div>';
     }
@@ -204,6 +202,6 @@ function Sekret(){
 }
 
 function Zamykanie(){
-    let ojciec4chyba = document.getElementById("panelAdminaBox");
+    let ojciec4chyba = document.getElementById("adminPanelBox");
     ojciec4chyba.innerHTML = '';
 }
