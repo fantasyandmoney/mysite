@@ -122,3 +122,8 @@ td {
     border-radius: 35px;
     margin: 20px;
 }
+display: flex;
+    width: 10%;
+    padding:15px;
+    flex-direction: column;
+    float: left;
