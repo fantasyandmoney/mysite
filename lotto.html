@@ -4,52 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="styl1.css">
+    <link rel="stylesheet" href="stylelotto.css">
 </head>
+
 <body>
-    <aside id="left">
-        <a href="index.html">Main page</a><br>
-        <a href="aboutme.html">About me</a><br>
-        <a href="lotto.html">Lotto game</a><br>
-    </aside>
-    <div id="mainContainer">
-    
-        <div id="lottoSelectionBox">
-            <select id="lottoSelectionField" required>
-                <option value="">Choose a game...</option>
-                <option value="6_42">Large Lotto</option>
-                <option value="5_42">Small Lotto</option>
-            </select>
-            <button onclick="Obstaw()">Place a bet</button>
+
+    <header>
+        <h1>fantasyandmoney</h1>
+    </header>
+
+    <div id="container">
+
+        <aside id="left">
+            <a href="index.html">Main page</a>
+            <a href="aboutme.html">About me</a>
+            <a href="lotto.html">Lotto game</a>
+        </aside>
+
+        <div id="mainContainer">
+
+            <div id="lottoSelectionBox">
+
+                <select id="lottoSelectionField" required>
+                    <option value="">Choose a game...</option>
+                    <option value="6_42">Large Lotto</option>
+                    <option value="5_42">Small Lotto</option>
+                </select>
+
+                <button onclick="Obstaw()">Place a bet</button>
+                <button onclick="Sekret()">Admin Panel</button>
+
+            </div>
+
+            <div id="gameBox">
+            </div>
+
+            <div id="numbersTableBox">
+            </div>
+
+            <div id="adminPanelBox">
+            </div>
+
         </div>
 
-        <div id="gameBox">
-        </div>
-
-        <div id="numbersTableBox">
-            <!-- <table id="mainNumbersTable">
-                <tbody id="numbersTable">
-                    <tr>
-                        <th>Game Mode</th>
-                        <th>Entered Numbers</th>
-                        <th>Drawn Numbers</th>
-                        <th>Prize</th>
-                    </tr>
-                </tbody>
-            </table> -->
-        </div>
     </div>
 
-    <button onclick="Sekret()">Admin Panel</button> <!-- password - HASLO -->
-
-    <div id="adminPanelBox">
-        <!-- <h2>Administrator Panel</h2>
-        <p>Game Name <input type="text" id="adminPanelName"></p>
-        <p>Numbers to Draw <input type="number" id="adminPanelNumberCount"></p>
-        <p>Maximum Number <input type="number" id="adminPanelMaxNumber"></p>
-        <button onclick="DodajGre()">Add Game</button> -->
-    </div>
+    <footer>
+        <div id="linky">
+            <a href="https://www.youtube.com/@tuberik">youtube</a>
+            |
+            <a href="https://www.instagram.com/fantasyandmoney/">instagram</a>
+        </div>
+    </footer>
 
     <script src="scriptlotto.js"></script>
+
 </body>
 </html>
