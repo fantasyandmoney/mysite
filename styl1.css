@@ -130,5 +130,7 @@ footer{
 body{
     background-image: url("bg.png") ;
     background-color:	#d9f0f6;
+    background-size: cover;
+    background-attachment: fixed;
     margin: 0%;
 }
