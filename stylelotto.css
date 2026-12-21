@@ -1,4 +1,6 @@
-
+*{
+    font-family: Arial, sans-serif;
+}
 header {
     background-color: #38abe4;
     color: white;
@@ -17,7 +19,6 @@ body {
     background-size: cover;
     background-attachment: fixed;
     margin: 0;
-    font-family: Arial, sans-serif;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
