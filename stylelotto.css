@@ -1,129 +1,210 @@
 
+header {
+    background-color: #38abe4;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
 body {
-    background-image: url("niekazino.jpg");
+    background-image: url("bg.png");
+    background-color: #d9f0f6;
     background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#container {
+    display: flex;
+    flex: 1;
+    align-items: stretch;
+}
+
+#left {
+    background-color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    width: 10%;
+    padding: 15px;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+#mainContainer {
+    background-color: rgba(255, 255, 255, 0.5);
     display: flex;
     flex-direction: column;
     align-items: center;
+    flex: 1;
+    min-height: 400px;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px;
+}
+#left a {
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    color: #35424a;
+    text-decoration: none;
 }
 
-button {
-    border-radius: 15px;
-}
-
-input {
-    border-radius: 10px;
-}
-
-select {
-    border-radius: 10px;
-}
-
-table {
-    border: 3px solid black;
-    color: black;
-    border-collapse: collapse;
-    background-color: red;
-}
-
-th {
-    border: 2px solid black;
-}
-
-td {
-    border: 1px solid black;
+#left a:hover {
+    background-color: #84cdec;
+    color: white;
 }
 
 #lottoSelectionBox {
-    background-color: red;
-    background-size: 20%;
-    border-radius: 35px;
+    background-color: rgba(132, 205, 236, 0.7);
+    border-radius: 5px;
     padding: 20px;
     margin: 20px;
     display: flex;
-    align-self: center;
     flex-direction: column;
+    gap: 12px;
     width: 250px;
 }
 
-#lottoSelectionBox button {
-    background-color: rgba(128, 0, 0, 0.5);
+button {
+    background-color: #35424a;
+    color: #84cdec;
+    padding: 7px 14px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
 }
 
-#lottoSelectionBox select {
-    background-color: rgba(128, 0, 0, 0.5);
+button:hover {
+    background-color: #84cdec;
+    color: white;
+}
+
+input {
+    background-color: white;
+    color: #35424a;
+    padding: 10px 6px;
+    border-radius: 3px;
+    border: 1px solid #84cdec;
+}
+
+input::placeholder {
+    color: #666;
+}
+
+select {
+    background-color: white;
+    color: #35424a;
+    padding: 8px;
+    border-radius: 3px;
+    border: 1px solid #84cdec;
 }
 
 #gameBox {
     display: flex;
     flex-direction: column;
-    align-self: center;
+    align-items: center;
+    gap: 10px;
+    margin: 15px;
 }
 
 #gameBox button {
-    background-color: rgb(0, 128, 0);
-}
-
-#gameBox input {
-    background-color: rgb(0, 128, 0);
-}
-
-#gameBox input::placeholder {
+    background-color: #38abe4;
     color: white;
 }
 
-.graBoxStyl {
-    display: flex;
-    justify-content: center;
-    background-color: green;
-    background-size: 20%;
-    border-radius: 35px;
-    padding: 10px;
-    margin: 0px;
-    width: 250px;
+#gameBox input {
+    background-color: white;
 }
 
-#panelAdminaBoxStyle {
-    background-color: aliceblue;
-    background-image: url(ryzyki.jpg);
+#numbersTableBox {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 15px;
+}
+
+table {
+    border: 2px solid #38abe4;
+    color: #35424a;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 100%;
+}
+
+th {
+    border: 1px solid #38abe4;
+    background-color: #84cdec;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #84cdec;
+    padding: 8px;
+    text-align: center;
+}
+
+#adminPanelBox {
+    background-color: rgba(255, 255, 255, 0.7);
+    background-image: url("ryzyki.jpg");
     background-size: cover;
-    border: 10px solid red;
-    border-radius: 35px;
+    border-radius: 5px;
     display: flex;
     flex-direction: column;
     text-align: center;
-    padding: 20px;
-    margin: 20px;
+    width: 300px;
     color: white;
 }
 
 #adminPanelBox h2 {
-    background-color: rgba(128, 0, 0, 0.5);
-    border-radius: 15px;
+    background-color: rgba(56, 171, 228, 0.8);
+    border-radius: 5px;
     padding: 10px;
 }
 
 #adminPanelBox p {
     display: flex;
-    background-color: rgba(128, 0, 0, 0.5);
-    border-radius: 15px;
+    background-color: rgba(56, 171, 228, 0.8);
+    border-radius: 5px;
     padding: 10px;
     justify-content: space-between;
+    gap: 10px;
 }
 
-#mainContainer {
-    background-color: rgba(0, 128, 0, 0.5);
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-self: center;
-    padding: 20px;
-    border: 10px solid red;
-    border-radius: 35px;
-    margin: 20px;
+#adminPanelBox input {
+    width: 100px;
 }
-display: flex;
-    width: 10%;
-    padding:15px;
-    flex-direction: column;
-    float: left;
+
+body > button {
+    display: block;
+    margin: 20px auto;
+}
+footer {
+    display: flex;
+    background-color: #38abe4;
+    color: white;
+    padding: 15px 20px;
+    gap: 15px;
+    flex-direction: row-reverse;
+    margin-top: auto;
+}
+
+footer #linky {
+    text-align: right;
+}
+
+footer #linky a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+footer #linky a:hover {
+    text-decoration: underline;
+}
