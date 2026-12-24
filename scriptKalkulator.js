@@ -14,7 +14,7 @@ function Dodaj(){
         }
     }
     else if(ocena > 6 || ocena < 0){
-        alert("Grade should be in a range of 0 to 6");
+        alert("Grade should be in a range of 1 to 6");
     }
     else{
         tablicaOcen.push(ocena);
