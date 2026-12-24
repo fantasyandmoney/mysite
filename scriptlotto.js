@@ -175,8 +175,8 @@ function tabelaLiczb(){
 
     ojciec.innerHTML +=
     '<tr id="wynikpodsumowanieitdID' + counterTabeli + '"><td>' + trybgry +
-    '</td>' + '<td>' + cyfrywprowadzane +
-    '</td>' + '<td>' + cyfryDobrze +
+    '</td>' + '<td>' + cyfrywprowadzane.join(', ') +
+    '</td>' + '<td>' + cyfryDobrze.join(', ') +
     '</td>' + '<td>' + nagroda +
     '</td></tr>';
 

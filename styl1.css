@@ -15,6 +15,26 @@ header{
     font-style: italic;
     opacity: 80%;
 }
+button {
+    background-color: #35424a;
+    color: #84cdec;
+    padding: 7px 14px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+}
+input {
+    background-color: white;
+    color: #35424a;
+    padding: 10px 6px;
+    border-radius: 3px;
+    border: 1px solid #84cdec;
+}
+
+input::placeholder {
+    color: #666;
+}
+
 nav{
     background-color: #84cdec;
     color:white;
@@ -137,3 +157,29 @@ body{
     background-attachment: fixed;
     margin: 0%;
 }
+
+
+/* ===== Телефоны ===== */
+@media (max-width: 700px) {
+    *, *::before, *::after { box-sizing: border-box; }
+    body { background-attachment: scroll; }
+    header { padding: 14px; }
+    header h1 { font-size: 24px; }
+    #container { flex-direction: column; justify-content: flex-start; }
+    #left {
+        float: none;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 6px;
+    }
+    #left br { display: none; }
+    #left a { margin: 0; padding: 12px 8px; text-align: center; }
+    main { width: auto; margin: 10px; padding: 16px; overflow-wrap: break-word; }
+    main img { width: 100%; max-width: 300px; height: auto; }
+    #right { display: none; } /* пока пустой */
+}
+
+/* Футер всегда внизу */
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+#container { flex: 1; min-height: 0; }

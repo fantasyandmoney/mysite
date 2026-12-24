@@ -209,3 +209,25 @@ footer #linky a {
 footer #linky a:hover {
     text-decoration: underline;
 }
+
+
+/* ===== Телефоны ===== */
+@media (max-width: 700px) {
+    *, *::before, *::after { box-sizing: border-box; }
+    body { background-attachment: scroll; }
+    header { padding: 14px; }
+    header h1 { font-size: 24px; }
+    #container { flex-direction: column; }
+    #left { width: 100%; flex-direction: row; justify-content: space-around; padding: 6px; }
+    #left a { margin: 0; padding: 12px 8px; text-align: center; }
+    #mainContainer { margin: 10px; padding: 10px; min-width: 0; }
+    #lottoSelectionBox { width: 100%; max-width: 320px; margin: 10px 0; padding: 16px; }
+    button, input, select { font-size: 16px; min-height: 44px; }
+    #adminPanelBox { width: 100%; max-width: 320px; }
+    #adminPanelBox p { flex-direction: column; }
+    #adminPanelBox input { width: 100%; }
+    #numbersTableBox { margin: 15px 0; }
+    #tabelaLiczbBoxStyle { width: 100%; overflow-x: auto; }
+    table { font-size: 13px; }
+    th, td { padding: 6px 4px; }
+}
