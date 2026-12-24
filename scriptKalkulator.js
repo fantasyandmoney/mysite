@@ -13,6 +13,9 @@ function Dodaj(){
             alert("Enter the weight!")
         }
     }
+    else if(ocena > 6 || ocena < 0){
+        alert("Grade should be in a range of 0 to 6");
+    }
     else{
         tablicaOcen.push(ocena);
         tablicaWag.push(waga);
